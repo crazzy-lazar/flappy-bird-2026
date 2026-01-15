@@ -1,0 +1,105 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\admin\\project 0\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E2793158-2D35-9ABA-C997-98CBB4676133}|Assembly-CSharp.csproj|c:\\users\\admin\\project 0\\assets\\birdscript.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E2793158-2D35-9ABA-C997-98CBB4676133}|Assembly-CSharp.csproj|solutionrelative:assets\\birdscript.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E2793158-2D35-9ABA-C997-98CBB4676133}|Assembly-CSharp.csproj|C:\\Users\\admin\\project 0\\assets\\pipemove.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E2793158-2D35-9ABA-C997-98CBB4676133}|Assembly-CSharp.csproj|solutionrelative:assets\\pipemove.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E2793158-2D35-9ABA-C997-98CBB4676133}|Assembly-CSharp.csproj|C:\\Users\\admin\\project 0\\assets\\pipespawnerscript.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E2793158-2D35-9ABA-C997-98CBB4676133}|Assembly-CSharp.csproj|solutionrelative:assets\\pipespawnerscript.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E2793158-2D35-9ABA-C997-98CBB4676133}|Assembly-CSharp.csproj|C:\\Users\\admin\\project 0\\assets\\logicscript.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E2793158-2D35-9ABA-C997-98CBB4676133}|Assembly-CSharp.csproj|solutionrelative:assets\\logicscript.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E2793158-2D35-9ABA-C997-98CBB4676133}|Assembly-CSharp.csproj|C:\\Users\\admin\\project 0\\assets\\pipemiddle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E2793158-2D35-9ABA-C997-98CBB4676133}|Assembly-CSharp.csproj|solutionrelative:assets\\pipemiddle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "pipemiddle.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\project 0\\Assets\\pipemiddle.cs",
+              "RelativeDocumentMoniker": "Assets\\pipemiddle.cs",
+              "ToolTip": "C:\\Users\\admin\\project 0\\Assets\\pipemiddle.cs",
+              "RelativeToolTip": "Assets\\pipemiddle.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAABWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T15:51:48.067Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "logicscript.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\project 0\\Assets\\logicscript.cs",
+              "RelativeDocumentMoniker": "Assets\\logicscript.cs",
+              "ToolTip": "C:\\Users\\admin\\project 0\\Assets\\logicscript.cs",
+              "RelativeToolTip": "Assets\\logicscript.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T15:36:57.728Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "pipespawnerscript.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\project 0\\Assets\\pipespawnerscript.cs",
+              "RelativeDocumentMoniker": "Assets\\pipespawnerscript.cs",
+              "ToolTip": "C:\\Users\\admin\\project 0\\Assets\\pipespawnerscript.cs",
+              "RelativeToolTip": "Assets\\pipespawnerscript.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T07:58:29.18Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "pipemove.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\project 0\\Assets\\pipemove.cs",
+              "RelativeDocumentMoniker": "Assets\\pipemove.cs",
+              "ToolTip": "C:\\Users\\admin\\project 0\\Assets\\pipemove.cs",
+              "RelativeToolTip": "Assets\\pipemove.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T07:52:36.847Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "BirdScript.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\project 0\\Assets\\BirdScript.cs",
+              "RelativeDocumentMoniker": "Assets\\BirdScript.cs",
+              "ToolTip": "C:\\Users\\admin\\project 0\\Assets\\BirdScript.cs",
+              "RelativeToolTip": "Assets\\BirdScript.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T07:36:58.78Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
